@@ -10,7 +10,7 @@
   "dependencies": {
     "serverless": "1.64.0",
     "uuid": "3.4.0",
-    "aws-sdk": "2.624.0"
+    "aws-sdk": "2.1693.0"
   },
   "keywords": [
     "lambda",
